@@ -50,7 +50,8 @@
   .hero { margin:24px 0 } .hero img { height:360px !important; object-fit:cover; object-position:top }
   @media (max-width:700px) { .hero img { height:auto !important } .actions .download { order:1 } .actions .hint { order:2 } main { padding-top:20px } h1 { font-size:1.6rem } .contact { order:-1 } .actions .button { width:100%; justify-content:center; min-height:58px; font-size:1.1rem; padding:0 16px }
     .actions .contact { background:var(--accent); color:#141e37; border-color:var(--accent) } .actions .download { background:transparent; color:var(--text); border:1px solid var(--line) } .brand .word { font-size:2.2rem } .brand svg { width:52px; height:52px } }
-.lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}</style>
+.lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}  .steps.plain .card::before { display: none; }
+</style>
 </head>
 <body>
 <nav class="lang" aria-label="اللهجة"><a href="../" hreflang="ar-LY">ليبي</a><a href="./" hreflang="ar-EG" aria-current="page">مصري</a><a href="../sa/" hreflang="ar-SA">سعودي</a></nav>
@@ -60,20 +61,27 @@
   <a class="preview hero" style="display:block" href="presentation/"><img src="../presentation/img/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Checkpoint" width="1366" height="768" style="height:auto"></a>
   <p class="lead">برنامج كاشير للكافيه والبلايستيشن والمطعم. الزبون يطلب من موبايله، والكاشير يسمع رقم الترابيزة والطلب ويوافق عليه.</p>
   <div class="row actions">
-    <a class="button download" href="https://github.com/checkpoint-pos/checkpoint-pos.github.io/releases/download/v1.9.1/Checkpoint-Setup.exe">⬇️ نزّله وجرّبه 7 أيام ببلاش</a>
+    <a class="button download" href="https://github.com/checkpoint-pos/checkpoint-pos.github.io/releases/download/v1.9.2/Checkpoint-Setup.exe">⬇️ نزّله وجرّبه 7 أيام ببلاش</a>
     <a class="button ghost contact" href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9">💬 ابعتلنا على واتساب ونجهّزه معاك</a>
     <a class="button ghost" href="https://pscafe-demo.azurewebsites.net/?lang=ar-EG">🌐 جرّبه أونلاين دلوقتي</a>
     <a class="button ghost" href="presentation/">🖥️ عرض البرنامج</a>
     <p class="muted small hint">البرنامج للكمبيوتر: افتح اللينك ده من كمبيوتر المحل عشان تنزّله.</p>
   </div>
   <div class="card price"><strong>أول 20 محل: 1,490 جنيه للسنة الأولى كلها، والتجهيز أونلاين علينا.</strong><br><span class="muted">بعدها 2,490 جنيه في السنة.</span></div>
-  <p class="muted small">الإصدار <bdi dir="ltr">1.9.1</bdi> · ويندوز 10 أو 11 (64 بت) · حجم الملف حوالي 125 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
+  <p class="muted small">الإصدار <bdi dir="ltr">1.9.2</bdi> · ويندوز 10 أو 11 (64 بت) · حجم الملف حوالي 125 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
 
   <h2>3 خطوات بس</h2>
   <div class="steps">
     <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">دوس مرتين على Checkpoint-Setup.exe، ووافق على رسالة ويندوز. التثبيت مش محتاج نت.</span></div>
     <div class="card"><strong>اعمل حساب المدير</strong><br><span class="muted">البرنامج يفتح لوحده. اكتب اسمك ورقمك السري.</span></div>
     <div class="card"><strong>ابدأ التجربة</strong><br><span class="muted">من الإعدادات › الاشتراك اكتب اسم المحل ورقم موبايلك ودوس «ابدأ التجربة». محتاج نت المرة دي بس، وبعدها البرنامج شغال كله 7 أيام من غير نت.</span></div>
+  </div>
+
+  <h2>اطمّن على محلك</h2>
+  <div class="steps plain">
+    <div class="card"><strong>النور قطع والناس بتلعب؟</strong><br><span class="muted">أول ما الجهاز يفتح، البرنامج يقولك وقف كام دقيقة، ويسألك تشيلها من الحساب ولا لأ. كل الطلبات محفوظة.</span></div>
+    <div class="card"><strong>الجهاز عطل؟</strong><br><span class="muted">نسخة من بيانات المحل كل يوم لوحدها. خد نسخة على فلاشة، ورجّعها على أي جهاز جديد بالفواتير والترابيزات المفتوحة.</span></div>
+    <div class="card"><strong>مين عمل خصم؟</strong><br><span class="muted">إنت اللي تحدد الكاشير يقدر يعمل خصم ولا لأ، وكل وردية بتتقفل باسم صاحبها.</span></div>
   </div>
 
   <h2>أمان الملف</h2>
@@ -85,7 +93,7 @@
       <li>المثبّت غير موقّع بشهادة ناشر. تحقّق من مصدر الملف وبصمته قبل التثبيت.</li>
       <li>عشان تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
     </ul>
-    <code>SHA-256: A0237177B0137EFDFBE0AA6F90573A8183D99CE5EF1EA45B545F57C1C34BD909</code>
+    <code>SHA-256: 08E37381A89C34025843EE9F7BAE34EF8D85AD70006553B84B1F68818FC44CBF</code>
     <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\Checkpoint-Setup.exe</span></p>
     </details>
   </div>
