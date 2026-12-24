@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="ar-SA" dir="rtl"><head><meta charset="utf-8"><title>Checkpoint - عرض البرنامج</title><style>@font-face{font-family:Outfit;src:url(../../presentation/Outfit.woff2) format("woff2");font-weight:100 900}
+.brand.checkpoint{font-family:Outfit,Cairo,sans-serif;font-weight:600;letter-spacing:-.02em;display:inline-flex;flex-direction:column;line-height:1}.brand.checkpoint small{font-family:Tajawal,sans-serif;font-size:.42em;letter-spacing:.12em;font-weight:500;opacity:.85;margin-top:.15em}
+@font-face{font-family:Tajawal;src:url(../../presentation/Tajawal-Regular.ttf);font-weight:400}
+@font-face{font-family:Tajawal;src:url(../../presentation/Tajawal-Medium.ttf);font-weight:500}
+@font-face{font-family:Tajawal;src:url(../../presentation/Tajawal-Bold.ttf);font-weight:700}
+@font-face{font-family:Tajawal;src:url(../../presentation/Tajawal-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Tajawal;src:url(../../presentation/Tajawal-Black.ttf);font-weight:900}
+@font-face{font-family:Cairo;src:url(../../presentation/Cairo.ttf);font-weight:200 1000}
+@page{size:297mm 167mm;margin:0}
+:root{--navy:#141e37;--salmon:#edb9b1;--salmon-d:#c9685c;--mint:#b6e5cb;--yellow:#f0dca2;--cream:#eef1f8;--ink:#121a2e;--muted:#46536f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tajawal,'Noto Color Emoji',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.slide{width:297mm;height:167mm;overflow:hidden;position:relative;background:var(--cream);padding:11mm 12mm 13mm;page-break-after:always;display:flex;gap:9mm;align-items:stretch}
+.slide:last-child{page-break-after:auto}
+.dark{background:radial-gradient(circle at 85% 0%,#2a4a9a 0,var(--navy) 55%,#0b1326 100%);color:#fff}
+h1,h2,h3{font-family:Cairo,Tajawal,sans-serif;line-height:1.25}
+h2{font-size:23pt;font-weight:900;margin:2mm 0 1mm}
+.kick{display:inline-block;background:var(--salmon);color:var(--navy);font-weight:800;font-size:11pt;padding:1.2mm 4mm;border-radius:20mm;align-self:flex-start}
+.txt{width:92mm;flex:none;display:flex;flex-direction:column}
+ul.bl{list-style:none;display:flex;flex-direction:column;gap:2.4mm;margin-top:4mm}
+ul.bl li{font-size:13pt;font-weight:500;line-height:1.4;display:flex;gap:2.5mm;align-items:flex-start;background:#fff;border-radius:3mm;padding:2.3mm 3mm;box-shadow:0 .5mm 1.5mm rgba(0,0,0,.06)}
+ul.bl li .ic{font-size:15pt;line-height:1.1;flex:none;width:7mm;text-align:center}
+ul.bl li b{font-weight:800}
+.media{flex:1;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.media.two{gap:3mm;justify-content:center}
+.dbl{display:flex;flex-direction:column}
+.dbl .shot img{height:100%;width:100%;object-fit:cover;object-position:top right}
+.shot{border-radius:4mm;overflow:hidden;box-shadow:0 2mm 6mm rgba(15,26,51,.28);border:1mm solid var(--navy);background:var(--navy)}
+.shot img{display:block;width:100%}
+.media>.shot{max-height:138mm}
+.media>.shot img{max-height:136mm;object-fit:cover;object-position:top}
+.cap{font-size:10pt;color:var(--muted);text-align:center;margin-top:1.2mm;font-weight:700}
+.foot{position:absolute;bottom:4.5mm;left:12mm;right:12mm;display:flex;justify-content:space-between;font-size:9pt;color:#5f6b88}
+.dark .foot{color:#aebbd6}
+.brand{font-family:Cairo;font-weight:900;direction:ltr;unicode-bidi:isolate}
+.phones{flex-direction:row;gap:6mm;justify-content:center;align-items:flex-start}
+.phone{width:50mm;border-radius:6mm;border:1.6mm solid #0b1326;overflow:hidden;box-shadow:0 2mm 6mm rgba(15,26,51,.3);background:#0b1326}
+.phone img{display:block;width:100%}
+/* cover */
+.cover{align-items:center}
+.cover .cl{width:115mm;flex:none}
+.logo{display:flex;align-items:center;gap:3mm;font-size:18pt}
+.logo .mark{color:#2a1412;width:11mm;height:11mm;border-radius:3mm;background:var(--salmon);display:grid;place-items:center;font-size:16pt}
+.cover h1{font-size:32pt;font-weight:1000;margin-top:8mm}
+.hl{color:var(--salmon)}
+.cover .sub{font-size:15pt;color:#f4f7ff;margin-top:4mm;font-weight:500}
+.pills{display:flex;gap:2mm;flex-wrap:wrap;margin-top:7mm}
+.pill{background:rgba(255,255,255,.1);border:.3mm solid rgba(255,255,255,.25);border-radius:20mm;padding:1.8mm 4mm;font-size:11.5pt;font-weight:700}
+.cr{flex:1;position:relative}
+.cr .shot{border-color:#2a4a9a;transform:rotate(-1.5deg)}
+.cphone{position:absolute;left:-6mm;bottom:-12mm;width:34mm;transform:rotate(4deg)}
+/* who */
+.slide:has(.cards3),.slide:has(.nav8){flex-direction:column;gap:0}
+.cards3{display:flex;gap:5mm;margin-top:6mm}
+.c3{flex:1;background:#fff;border-radius:5mm;padding:6mm;text-align:center;box-shadow:0 .6mm 2mm rgba(0,0,0,.06);border-top:2mm solid var(--salmon-d)}
+.c3 .e{font-size:30pt}.c3 h3{font-size:17pt;font-weight:900;margin-top:2mm}.c3 p{font-size:13pt;margin-top:1.5mm;color:var(--muted)}
+.goals{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:6mm}
+.goals div{background:var(--navy);color:#fff;border-radius:4mm;padding:4.5mm;display:flex;flex-direction:column;gap:1.5mm}
+.goals b{font-size:13.5pt}.goals span{font-size:11.5pt;color:#aebbd6}
+.nav8{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:6mm}
+.nav8 div{background:#fff;border-radius:4mm;padding:4.5mm;text-align:center;box-shadow:0 .6mm 2mm rgba(0,0,0,.06);display:flex;flex-direction:column;gap:1mm}
+.nav8 .e{font-size:22pt}.nav8 b{font-size:15pt;font-family:Cairo}.nav8 span{font-size:11.5pt;color:var(--muted)}
+.note{margin-top:5mm;background:var(--yellow);border-radius:3mm;padding:3mm 5mm;font-size:12.5pt;font-weight:700}
+/* end */
+.end{align-items:center}
+.end .cl{flex:1}
+.end h2{font-size:30pt}
+.steps{display:flex;gap:3mm;margin-top:6mm}
+.steps>div{flex:1;background:rgba(255,255,255,.08);border-radius:4mm;padding:4mm 3mm;text-align:center;font-size:13pt;font-weight:700;line-height:1.6}
+.steps .n{width:10mm;height:10mm;border-radius:50%;background:var(--salmon);color:var(--navy);font-weight:900;font-size:15pt;display:grid;place-items:center;margin:0 auto 2mm;font-family:Cairo}
+.code{background:#fff;color:var(--navy);border-radius:1.5mm;padding:0 2mm}
+.call{margin-top:6mm;background:var(--salmon);color:var(--navy);border-radius:5mm;padding:4.5mm 6mm;text-align:center}
+.call .t{font-family:Cairo;font-size:18pt;font-weight:900}.call .num{font-size:16pt;font-weight:800;margin-top:1.5mm;direction:ltr}
+.qrbox{width:70mm;flex:none;background:var(--cream);color:var(--navy);border-radius:6mm;padding:6mm;text-align:center;font-size:10pt;direction:ltr}
+.qrbox img{width:100%;display:block;margin-bottom:2mm}
+.qrbox small{display:block;direction:rtl;color:var(--muted);font-size:10pt;margin-top:1mm}
+.lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}.webbar .lang{position:static;background:none;border:1px solid #2e3b59}</style><link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* On screen: slides one under another on a dark page, scaled down to fit narrow screens. Printing keeps the original A4-wide pages. */
+@media screen {
+  html { background:#0b1326 }
+  body { padding:calc((var(--bar,76px) + 24px) / var(--fit,1)) 0 40px; display:flex; flex-direction:column; align-items:center; gap:24px; zoom:var(--fit,1) }
+  .slide { box-shadow:0 8px 32px rgba(0,0,0,.45); border-radius:6mm; flex:none }
+  .webbar { position:fixed; inset:0 0 auto 0; z-index:10; display:flex; gap:12px; justify-content:center; align-items:center; flex-wrap:wrap;
+            padding:12px; background:rgba(11,19,38,.94); backdrop-filter:blur(8px); font-family:Tajawal,sans-serif; zoom:calc(1 / var(--fit,1)) }
+  .webbar a { min-height:48px; display:inline-flex; align-items:center; padding:0 22px; border-radius:999px; text-decoration:none; font-weight:700; font-size:17px }
+  .webbar .main { background:#edb9b1; color:#141e37 } .webbar .ghost { color:#fff; border:1px solid #2e3b59 }
+}
+@media screen and (max-width:700px) { .webbar a { min-height:44px; padding:0 14px; font-size:15px } .webbar .home { display:none } }
+@media print { .webbar { display:none } }
+</style>
+<script>
+  // Fit the 297 mm slides into narrow screens (phones) without sideways scrolling.
+  function fitSlides() {
+    const slideWidth = 297 * 96 / 25.4 + 32
+    const root = document.documentElement.style
+    root.setProperty('--fit', Math.min(1, window.innerWidth / slideWidth).toFixed(3))
+    const bar = document.querySelector('.webbar')
+    if (bar) root.setProperty('--bar', bar.getBoundingClientRect().height + 'px')
+  }
+  fitSlides(); window.addEventListener('resize', fitSlides); window.addEventListener('DOMContentLoaded', fitSlides)
+</script>
+<style>
+.bl .ic:where(:not(:empty)){color:#46536f}
+.guest .txt{width:101mm;justify-content:center}
+.guest h2{font-size:24pt;margin-bottom:2mm}
+.guest .ic,.sa .ic{background:#f0b8b0;color:#2a1412;border-radius:50%;font:bold 12pt/7mm Cairo;text-align:center;height:7mm}
+.guest .pair{flex:1;display:flex;align-items:center;justify-content:center;gap:12mm;background:#e1e6f0;border-radius:6mm}
+.pair .phone{width:fit-content;max-width:63mm}.pair .phone img{width:auto;max-width:60mm;max-height:134mm}
+.pair aside{width:61mm}
+.pair aside p{font-size:15pt;line-height:1.55;margin-top:3mm}
+.pair aside h3{font-size:19pt}
+.pair aside b{display:block;font:900 40pt/1.5 Cairo;color:#2e3b59}
+.end a{color:#141e37;font-weight:800;text-underline-offset:4px}
+@media screen and (max-width:700px){.webbar{gap:5px;padding:6px}.webbar a{min-height:40px;font-size:14px;padding:0 10px}.webbar .lang{padding:1px}}
+</style></head><body>
+<nav class="webbar">
+  <span class="lang" aria-label="اللهجة"><a href="../../presentation/" hreflang="ar-LY">ليبي</a><a href="../../eg/presentation/" hreflang="ar-EG">مصري</a><a href="./" hreflang="ar-SA" aria-current="page">سعودي</a></span>
+  <a class="main" href="https://github.com/checkpoint-pos/checkpoint-pos.github.io/releases/latest/download/Checkpoint-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام</a>
+  <a class="ghost home" href="../">الصفحة الرئيسية</a>
+  <a class="ghost" href="PS-Cafe-presentation-ar.pdf">📄 نسخة PDF</a>
+</nav>
+
+<section class="slide dark cover">
+ <div class="cl">
+  <div class="logo"><div class="mark"><svg viewBox="4 4 56 56" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22" stroke-width="7" stroke-dasharray="106 200"/><circle cx="48.35" cy="17.28" r="5" fill="#1d3570" stroke="none"/><path d="M24 32.5L30 38.5L40.5 26" stroke-width="5"/></svg></div><span class="brand checkpoint">Checkpoint<small dir="rtl" style="letter-spacing:0">كاشير المقاهي وصالات الألعاب</small></span></div>
+  <h1>برنامج الكاشير<br><span class="hl">للمقاهي وصالات الألعاب</span></h1>
+  <p class="sub">من طلب العميل على جواله إلى سداد الحساب عند الكاشير.</p>
+  <div class="pills"><div class="pill">✅ سهل لأي موظف</div><div class="pill">✅ باللهجة السعودية</div><div class="pill">✅ كمبيوتر وجوال وتابلت</div></div>
+ </div>
+ <div class="cr"><div class="shot"><img src="../../presentation/img-sa/a-floor-bill.jpg"></div>
+  <div class="phone cphone"><img src="../../presentation/img-sa/r-phone-home.jpg"></div></div>
+</section>
+<section class="slide">
+ <div class="kick">لمن صمّمناه؟</div><h2>نظام واحد لثلاثة أنواع من المحلات</h2>
+ <div class="cards3">
+  <div class="c3"><div class="e">🎮</div><h3>صالة ألعاب ومقهى</h3><p>وقت الأجهزة + الطلبات في حساب واحد.</p></div>
+  <div class="c3"><div class="e">☕</div><h3>مقهى</h3><p>طاولات ومشروبات وطلبات.</p></div>
+  <div class="c3"><div class="e">🍽️</div><h3>مطعم</h3><p>صالة، سفري، مطبخ، مخزن.</p></div>
+ </div>
+ <div class="goals">
+  <div><b>💰 طابق النقد</b><span>الدرج والوردية والعجز.</span></div>
+  <div><b>📦 تابع الكميات</b><span>المخزن والجرد والتالف.</span></div>
+  <div><b>📊 راجع أداء المحل</b><span>تقارير المبيعات والمصاريف.</span></div>
+  <div><b>👥 نظّم فريقك</b><span>حساب وصلاحيات لكل موظف.</span></div>
+ </div>
+<div class="foot"><span class="brand">Checkpoint</span><span>2 من 28</span></div></section>
+<section class="slide"><div class="kick">خريطة البرنامج</div><h2>ثمانية أقسام في القائمة الجانبية</h2><div class="nav8"><div><div class="e">🏠</div><b>الرئيسية</b><span>الطاولات والبلايستيشن</span></div><div><div class="e">🕐</div><b>الوردية</b><span>فتح وإغلاق الدرج</span></div><div><div class="e">🍳</div><b>المطبخ</b><span>شاشة المطبخ والبار</span></div><div><div class="e">🧾</div><b>المبيعات</b><span>الفواتير والعملاء</span></div><div><div class="e">🚚</div><b>المشتريات</b><span>فواتير الشراء والموردين</span></div><div><div class="e">📦</div><b>المخزن</b><span>الأصناف والجرد</span></div><div><div class="e">📊</div><b>التقارير</b><span>ملخص أداء المحل</span></div><div><div class="e">⚙️</div><b>الإعدادات</b><span>القائمة والموظفين والأسعار</span></div></div><p class="note">كل موظف يشوف الأقسام المسموح له فيها حسب صلاحياته.</p><div class="foot"><span class="brand">Checkpoint</span><span>3 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">01 · الدخول</div><h2>كل موظف يدخل بحسابه</h2><ul class="bl"><li><span class="ic">1</span><span>أعط كل موظف رمز دخول ورقمًا سريًا.</span></li><li><span class="ic">2</span><span>حدّد وش يقدر يسوي حسب دوره في المحل.</span></li><li><span class="ic">3</span><span>تقدر تراجع مبيعات كل موظف من التقارير.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/w-login.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>4 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">02 · الرئيسية</div><h2>وش الطاولات المتاحة؟</h2><ul class="bl"><li><span class="ic">1</span><span>اعرف حالة كل طاولة من لونها والكلمة المكتوبة عليها.</span></li><li><span class="ic">2</span><span>افتح الطاولة عشان تشوف الوقت والطلبات والمجموع.</span></li><li><span class="ic">3</span><span>إذا طلب العميل الحساب، تظهر لك حالة الطاولة.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/a-floor-bill.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>5 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">03 · وقت اللعب</div><h2>الوقت والطلبات في حساب واحد</h2><ul class="bl"><li><span class="ic">1</span><span>اختر نوع اللعب وسعر الساعة عند بداية الجلسة.</span></li><li><span class="ic">2</span><span>تابع مدة اللعب وقيمتها مع كل طلب.</span></li><li><span class="ic">3</span><span>إذا احتجت تعدّل الوقت، راجع بداية الجلسة قبل الحفظ.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/w-edit-time.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>6 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">04 · إضافة طلب</div><h2>خذ الطلب من عند الطاولة</h2><ul class="bl"><li><span class="ic">1</span><span>ابحث عن الصنف أو اختره من القائمة.</span></li><li><span class="ic">2</span><span>حدّد الكمية والإضافات مثل نوع الحليب.</span></li><li><span class="ic">3</span><span>راجع المبلغ ثم أرسل الطلب للمطبخ.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/v-add-order.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>7 من 28</span></div></section>
+<section class="slide guest"><div class="txt"><div class="kick">05 · الطلب من الطاولة</div><h2>العميل يطلب من جواله</h2><ul class="bl"><li><span class="ic">1</span><span>من زر QR اطبع رمز لكل طاولة باسم الكمبيوتر بعد ما تجرّبه على شبكة المحل.</span></li><li><span class="ic">2</span><span>العميل يتصل بواي فاي المحل ويمسح الرمز. تفتح القائمة بدون تحميل تطبيق.</span></li><li><span class="ic">3</span><span>يختار الأصناف والكميات ويرسل الطلب للكاشير.</span></li></ul></div><div class="pair"><div class="phone"><img src="../../presentation/img-sa/order-menu.jpg" alt="الطلب من الطاولة"></div><aside><b>QR</b><h3>رمز لكل طاولة</h3><p>تقدر تفعّل رمز دخول جديد لكل زيارة.</p></aside></div><div class="foot"><span class="brand">Checkpoint</span><span>8 من 28</span></div></section>
+<section class="slide guest"><div class="txt"><div class="kick">06 · مراجعة الطلبات</div><h2>الكاشير يسمع الطلب قبل اعتماده</h2><ul class="bl"><li><span class="ic">1</span><span>الجرس يتكرر كل 10 ثواني لين تتخذ إجراء، حتى لو فتحت الطلب.</span></li><li><span class="ic">2</span><span>فعّل «صوت عربي» عشان تسمع اسم الطاولة والأصناف والكميات أو الخدمة المطلوبة.</span></li><li><span class="ic">3</span><span>وافق أو ارفض أو أجّل، أو أرسل التعديل للعميل عشان يؤكده. الطلب ما ينضاف للحساب قبل الموافقة.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/order-review.jpg" alt="مراجعة الطلبات"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>9 من 28</span></div></section>
+<section class="slide guest"><div class="txt"><div class="kick">07 · فاتورتي</div><h2>كم صار الحساب؟</h2><ul class="bl"><li><span class="ic">1</span><span>من «فاتورتي» يقدر العميل يشوف بداية الجلسة ومدة اللعب وتكلفتها.</span></li><li><span class="ic">2</span><span>يراجع الأصناف اللي اعتمدها الكاشير، والكمية وسعر كل صنف.</span></li><li><span class="ic">3</span><span>يشوف الإجمالي الحالي بالريال ويطلب الحساب من جواله.</span></li></ul></div><div class="pair"><div class="phone"><img src="../../presentation/img-sa/order-bill.jpg" alt="فاتورتي"></div><aside><b><svg width="60" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M9 43V5h30v38l-7-5-8 5-8-5Z M16 14h16 M16 22h16 M16 30h7"/></svg></b><h3>وقت اللعب والطلبات</h3><p>المبلغ يتغيّر مع استمرار اللعب.</p></aside></div><div class="foot"><span class="brand">Checkpoint</span><span>10 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">08 · نقل الطاولة</div><h2>غيّر مكان الجلسة</h2><ul class="bl"><li><span class="ic">1</span><span>إذا انتقل العميل، افتح طاولته واختر «نقل».</span></li><li><span class="ic">2</span><span>حدّد طاولة فاضية من القائمة.</span></li><li><span class="ic">3</span><span>يتنقل معها الوقت والطلبات بدون ما تعيد إدخالها.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/w-move.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>11 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">09 · الدفع والوردية</div><h2>كم في الدرج؟</h2><ul class="bl"><li><span class="ic">1</span><span>ابدأ الوردية وسجّل مبلغ البداية.</span></li><li><span class="ic">2</span><span>افتح الحساب وراجع وقت اللعب والأصناف مع العميل.</span></li><li><span class="ic">3</span><span>سجّل طريقة الدفع عشان تفصل النقد عن البطاقة.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-shift.jpg"></div><div class="cap">رصيد بداية الوردية</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/x-pay.jpg"></div><div class="cap">تفاصيل الحساب عند الدفع</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>12 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">10 · تقرير الورديات</div><h2>طابق الدرج آخر الوردية</h2><ul class="bl"><li><span class="ic">1</span><span>راجع المبيعات حسب طريقة الدفع.</span></li><li><span class="ic">2</span><span>قارن المبلغ المتوقع بالمبلغ اللي عدّه الكاشير.</span></li><li><span class="ic">3</span><span>شوف الفرق لكل وردية وتابع سببه مع الموظف.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/g-rep-shifts.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>13 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">11 · المطبخ والطباعة</div><h2>كل طلب يوصل للمحطة المناسبة</h2><ul class="bl"><li><span class="ic">1</span><span>خلّ المشروبات تروح للبار والأكل للمطبخ.</span></li><li><span class="ic">2</span><span>تابع الأصناف اللي تنتظر التجهيز.</span></li><li><span class="ic">3</span><span>حدّد طابعة كل محطة من الإعدادات.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/d-kitchen.jpg"></div><div class="cap">الطلبات في المطبخ</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-set-print.jpg"></div><div class="cap">إعداد محطات الطباعة</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>14 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">12 · فواتير البيع</div><h2>ارجع لأي فاتورة</h2><ul class="bl"><li><span class="ic">1</span><span>حدّد الفترة وابحث برقم الفاتورة.</span></li><li><span class="ic">2</span><span>راجع الأصناف والكميات وطريقة الدفع.</span></li><li><span class="ic">3</span><span>إذا احتجت تسجّل مرتجع، افتح الفاتورة الأصلية.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/j-invoices.jpg"></div><div class="cap">فواتير الفترة</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-invoice.jpg"></div><div class="cap">تفاصيل فاتورة واحدة</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>15 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">13 · حسابات العملاء</div><h2>اعرف كم باقي على العميل</h2><ul class="bl"><li><span class="ic">1</span><span>افتح حساب العميل لمراجعة الرصيد.</span></li><li><span class="ic">2</span><span>سجّل المبلغ اللي سدّده حتى لو دفع جزء منه.</span></li><li><span class="ic">3</span><span>راجع الحركات السابقة قبل ما تسجّل دفعة جديدة.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/k-customers.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>16 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">14 · المشتريات</div><h2>وش اشتريت من المورّد؟</h2><ul class="bl"><li><span class="ic">1</span><span>سجّل فاتورة الشراء بالأصناف والكميات والتكلفة.</span></li><li><span class="ic">2</span><span>راجع الفواتير السابقة خلال فترة تختارها.</span></li><li><span class="ic">3</span><span>قارن إجمالي المشتريات مع الفترات السابقة.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-purch-list.jpg"></div><div class="cap">فواتير الشراء</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/i-rep-purchases.jpg"></div><div class="cap">تقرير المشتريات</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>17 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">15 · المخزون</div><h2>كم باقي من كل صنف؟</h2><ul class="bl"><li><span class="ic">1</span><span>ابحث عن الصنف في قائمة المخزون.</span></li><li><span class="ic">2</span><span>راجع الكمية المتوفرة وتكلفتها.</span></li><li><span class="ic">3</span><span>افتح سجل الصنف عشان تعرف متى دخل وطلع.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/l-stock.jpg"></div><div class="cap">رصيد الأصناف</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-stock-item.jpg"></div><div class="cap">حركة صنف واحد</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>18 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">16 · الجرد</div><h2>طابق الكمية مع الموجود</h2><ul class="bl"><li><span class="ic">1</span><span>عدّ الأصناف الموجودة في المستودع.</span></li><li><span class="ic">2</span><span>أدخل الكمية الفعلية لكل صنف.</span></li><li><span class="ic">3</span><span>راجع الفرق قبل ما تعتمد الجرد.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/m-count.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>19 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">17 · التقارير</div><h2>كيف كان شغل المحل؟</h2><ul class="bl"><li><span class="ic">1</span><span>اختر اليوم أو الشهر أو فترة محددة.</span></li><li><span class="ic">2</span><span>راجع المبيعات والمشتريات والمصاريف مع بعض.</span></li><li><span class="ic">3</span><span>افتح كل تقرير عشان تعرف تفاصيل الأرقام.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/e-rep-overview.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>20 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">18 · تقرير المبيعات</div><h2>وش أكثر صنف ينباع؟</h2><ul class="bl"><li><span class="ic">1</span><span>شوف عدد الفواتير وإجمالي المبيعات.</span></li><li><span class="ic">2</span><span>قارن الأصناف حسب الكمية والقيمة.</span></li><li><span class="ic">3</span><span>استفد من الأرقام في تجهيز طلبية الأسبوع.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/f-rep-sales.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>21 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">19 · المصاريف والتالف</div><h2>وين راحت المصاريف؟</h2><ul class="bl"><li><span class="ic">1</span><span>سجّل المصاريف أول بأول.</span></li><li><span class="ic">2</span><span>حدّد الأصناف التالفة والكميات.</span></li><li><span class="ic">3</span><span>راجع تكلفة التالف على حدة وشوف وين تقدر تقلّل الهدر.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/h-rep-expenses.jpg"></div><div class="cap">تفاصيل المصاريف</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-rep-waste.jpg"></div><div class="cap">تكلفة التالف</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>22 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">20 · قائمة الأصناف</div><h2>اضبط القائمة على ذوق عملائك</h2><ul class="bl"><li><span class="ic">1</span><span>رتّب الأصناف في أقسام عشان يسهل الوصول لها.</span></li><li><span class="ic">2</span><span>حدّد سعر كل صنف بالريال.</span></li><li><span class="ic">3</span><span>أضف الخيارات المتاحة وأي فرق في السعر.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/n-menu.jpg"></div><div class="cap">الأصناف والأسعار</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-set-mods.jpg"></div><div class="cap">خيارات الطلب والإضافات</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>23 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">21 · أسعار الوقت والطاولات</div><h2>كل جهاز له سعره</h2><ul class="bl"><li><span class="ic">1</span><span>حدّد أسعار اللعب حسب نوع الجلسة.</span></li><li><span class="ic">2</span><span>سمّ الطاولات والأجهزة بنفس الأسماء الموجودة في المحل.</span></li><li><span class="ic">3</span><span>راجع القائمة قبل ما تطبع رموز الطلب.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/o-timeprices.jpg"></div><div class="cap">أسعار اللعب</div></div><div class="dbl"><div class="shot" style="height:56.5mm"><img src="../../presentation/img-sa/w-set-tables.jpg"></div><div class="cap">أسماء الطاولات والأجهزة</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>24 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">22 · الفريق والصلاحيات</div><h2>حدّد مهام كل موظف</h2><ul class="bl"><li><span class="ic">1</span><span>أضف الموظف وحدّد دوره في المحل.</span></li><li><span class="ic">2</span><span>اختر من يقدر يلغي صنف أو يعدّل وقت الجلسة.</span></li><li><span class="ic">3</span><span>تحكّم في ظهور مبالغ الوردية للكاشير.</span></li></ul></div><div class="media two"><div class="dbl"><div class="shot" style="height:41.6mm"><img src="../../presentation/img-sa/p-staff.jpg"></div><div class="cap">حسابات الموظفين</div></div><div class="dbl"><div class="shot" style="height:65.5mm"><img src="../../presentation/img-sa/q-perms.jpg"></div><div class="cap">صلاحيات الكاشير</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>25 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">23 · الاشتراك</div><h2>ابدأ تجربتك بالسعودي</h2><ul class="bl"><li><span class="ic">1</span><span>من الإعدادات افتح الاشتراك، واختر اللهجة السعودية.</span></li><li><span class="ic">2</span><span>أدخل اسم المحل ورقم الجوال وفعّل التجربة وأنت متصل بالإنترنت.</span></li><li><span class="ic">3</span><span>تظهر مبالغ البيع بالريال. راجع أسعارك قبل أول عملية بيع.</span></li></ul></div><div class="media"><div class="shot"><img src="../../presentation/img-sa/w-set-sub.jpg"></div></div><div class="foot"><span class="brand">Checkpoint</span><span>26 من 28</span></div></section>
+<section class="slide sa"><div class="txt"><div class="kick">24 · الجوال والتابلت</div><h2>خذ الطلب من عند العميل</h2><ul class="bl"><li><span class="ic">1</span><span>النادل يقدر يسجّل الطلب من شاشة جوال مهيأة له.</span></li><li><span class="ic">2</span><span>العميل يمسح رمز الطاولة على شبكة المحل ويفتح قائمة مستقلة.</span></li><li><span class="ic">3</span><span>طلبات العميل تحتاج موافقة الكاشير قبل ما تنضاف للحساب.</span></li></ul></div><div class="media phones"><div><div class="phone"><img src="../../presentation/img-sa/r-phone-home.jpg"></div><div class="cap">شاشة الموظف</div></div><div><div class="phone"><img src="../../presentation/img-sa/w-phone-bill.jpg"></div><div class="cap">حساب الطاولة</div></div></div><div class="foot"><span class="brand">Checkpoint</span><span>27 من 28</span></div></section>
+<section class="slide dark end">
+ <div class="cl">
+  <div class="kick">ابدأ اليوم</div>
+  <h2>جرّب البرنامج بنفسك.</h2>
+  <div class="steps"><div><div class="n">1</div>امسح الرمز</div><div><div class="n">2</div>ادخل بكود <b class="code">1</b> ورقم سري <b class="code">1234</b></div><div><div class="n">3</div>جرّب شاشة الطاولات والطلبات</div></div>
+  <div class="call"><a href="https://pscafe-demo.azurewebsites.net/?lang=ar-SA">افتح النسخة التجريبية من المتصفح</a></div>
+ </div>
+ <div class="qrbox"><img src="../../presentation/img-sa/qr.svg"><div>pscafe-demo.azurewebsites.net</div><small>نسخة تجربة ببيانات وهمية</small></div>
+<div class="foot"><span class="brand">Checkpoint</span><span>28 من 28</span></div></section>
+</body></html>
