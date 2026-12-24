@@ -3,10 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Checkpoint — برنامج الكاشير للكافيه والبلايستيشن</title>
+<title>برنامج إدارة محل بلايستيشن وكافيه، حساب الوقت والطلبات | Checkpoint</title>
+<link rel="canonical" href="https://checkpoint-pos.github.io/eg/">
+<link rel="alternate" hreflang="ar-EG" href="https://checkpoint-pos.github.io/eg/">
+<link rel="alternate" hreflang="ar-LY" href="https://checkpoint-pos.github.io/">
+<link rel="alternate" hreflang="ar-SA" href="https://checkpoint-pos.github.io/sa/">
+<link rel="alternate" hreflang="x-default" href="https://checkpoint-pos.github.io/">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b1326">
-<meta name="description" content="برنامج كاشير عربي للكافيه والبلايستيشن والمطعم. جرّبه 7 أيام ببلاش، وبيكمّل شغل حتى لو النت قطع.">
+<meta name="description" content="برنامج كاشير لمحلات البلايستيشن والكافيهات في مصر: يحسب وقت كل جهاز بالدقيقة، والطلبات على نفس الفاتورة، وقفلة الوردية باسم الكاشير. جرّبه 7 أيام ببلاش.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Checkpoint">
 <meta property="og:locale" content="ar_EG">
@@ -51,6 +56,7 @@
   @media (max-width:700px) { .hero img { height:auto !important } .actions .download { order:1 } .actions .hint { order:2 } main { padding-top:20px } h1 { font-size:1.6rem } .contact { order:-1 } .actions .button { width:100%; justify-content:center; min-height:58px; font-size:1.1rem; padding:0 16px }
     .actions .contact { background:var(--accent); color:#141e37; border-color:var(--accent) } .actions .download { background:transparent; color:var(--text); border:1px solid var(--line) } .brand .word { font-size:2.2rem } .brand svg { width:52px; height:52px } }
 .lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}  .steps.plain .card::before { display: none; }
+  .questions h3 { font-size:1.15rem; margin:26px 0 4px } .questions h3:first-child { margin-top:0 } .questions p { margin:0; color:var(--muted) }
 </style>
 </head>
 <body>
@@ -106,6 +112,24 @@
 
   <h2>بعد التجربة</h2>
   <div class="card muted">بعد الـ 7 أيام، البرنامج يقفل فتح ترابيزات وطلبات جديدة لحد ما تشترك. الحسابات المفتوحة تتقفل عادي، والتقارير وبياناتك كلها محفوظة على جهازك. كلّمنا عشان تشترك وتاخد كود التفعيل.<p>في الاشتراك، وصّل الجهاز بالنت مرة كل 3 أيام على الأقل عشان الاشتراك يتجدّد. بين المرات البرنامج شغال من غير نت.</p><div class="row" style="margin-top:16px"><a class="button" href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9">💬 كلّمنا على واتساب</a></div></div>
+
+  <h2 id="questions">أسئلة أصحاب محلات البلايستيشن</h2>
+  <div class="card questions">
+    <h3>إزاي البرنامج بيحسب وقت البلايستيشن؟</h3>
+    <p>كل جهاز ليه عدّاد وسعر ساعة. الكاشير يفتح الجهاز، والحساب يمشي بالدقيقة لحد ما يقفله. ولو الدراعات زادت من اتنين لأربعة في النص، كل جزء بيتحسب بسعره.</p>
+    <h3>الطلبات بتنزل على حساب الجهاز؟</h3>
+    <p>أيوه. الشاي والساندوتش بينزلوا على نفس فاتورة اللعب. والزبون يقدر يطلب من موبايله على واي فاي المحل، والطلب مايتحسبش غير لما الكاشير يوافق عليه.</p>
+    <h3>أعرف منين لو الدرج ناقص؟</h3>
+    <p>كل كاشير بيفتح الوردية ويقفلها باسمه وبالعدّ، والفرق بين المفروض والموجود بيبان في التقرير.</p>
+    <h3>برنامج الكاشير شغّال من غير نت؟</h3>
+    <p>أيوه، البرنامج على كمبيوتر المحل. بعد الاشتراك محتاج نت مرة كل 3 أيام على الأقل عشان الاشتراك يتأكد، وينفع من هوت سبوت الموبايل.</p>
+    <h3>السعر كام؟</h3>
+    <p>1,490 جنيه للسنة الأولى كلها لأول 20 محل، وبعدها 2,490 جنيه في السنة. مفيش حد لعدد الأجهزة ولا الترابيزات ولا الموظفين. الاشتراك الواحد على كمبيوتر كاشير واحد.</p>
+    <h3>ينفع لكافيه من غير بلايستيشن؟</h3>
+    <p>ينفع، كافيه أو مطعم. التجربة بتفتح على «بلايستيشن وكافيه»، فاستعمل الترابيزات والطلبات بس. ولما تشترك، قولنا نوع محلك ونظبط الشاشة عليه.</p>
+    <h3>محتاج كمبيوتر إيه؟</h3>
+    <p>كمبيوتر أو لابتوب عليه ويندوز 10 أو 11، 64 بت.</p>
+  </div>
 
   <footer>© Checkpoint · واتساب <a href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9"><bdi dir="ltr">01011116053</bdi></a></footer>
 </main>
