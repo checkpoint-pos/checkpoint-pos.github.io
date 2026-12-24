@@ -6,7 +6,17 @@
 <title>Checkpoint — برنامج الكاشير للكافيه والبلايستيشن</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b1326">
-<meta name="description" content="برنامج كاشير عربي للكافيه والبلايستيشن والمطعم. جرّبه 7 أيام ببلاش، ويشتغل من غير نت.">
+<meta name="description" content="برنامج كاشير عربي للكافيه والبلايستيشن والمطعم. جرّبه 7 أيام بلاش، ويكمّل الخدمة حتى لو النت انقطع.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Checkpoint">
+<meta property="og:locale" content="ar_LY">
+<meta property="og:url" content="https://checkpoint-pos.github.io/">
+<meta property="og:title" content="كل دقيقة لعب وكل طلب على الفاتورة، والخزنة مضبوطة باسم الكاشير.">
+<meta property="og:description" content="برنامج كاشير عربي للكافيه والبلايستيشن والمطعم. جرّبه 7 أيام بلاش، ويكمّل الخدمة حتى لو النت انقطع.">
+<meta property="og:image" content="https://checkpoint-pos.github.io/share-ly.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root { --bg:#0b1326; --panel:#141e37; --line:#2e3b59; --text:#f4f7ff; --muted:#aebbd6; --accent:#edb9b1; --maroon:#1d3570; }
   @font-face { font-family:Outfit; font-weight:100 900; src:url(presentation/Outfit.woff2) format("woff2") }
@@ -33,20 +43,30 @@
   .brand .word span { color:var(--accent) } footer a { color:var(--accent) }
   .brand .tag { font-size:1.05rem; color:var(--muted); margin-top:4px }
   footer { margin-top:56px; color:var(--muted); font-size:.95rem }
+  h1 { font-size:2.1rem; line-height:1.35 }
+  .contact { order:0 } .hint { flex-basis:100%; margin:0 }
+  .price { margin-top:24px; border-color:var(--accent); font-size:1.2rem }
+  details summary { cursor:pointer; min-height:48px; display:flex; align-items:center; font-weight:700 } details summary::before { content:"＋"; margin-inline-end:10px } details[open] summary::before { content:"－" }
+  .hero { margin:24px 0 } .hero img { height:360px !important; object-fit:cover; object-position:top }
+  @media (max-width:700px) { .hero img { height:auto !important } .actions .download { order:1 } .actions .hint { order:2 } main { padding-top:20px } h1 { font-size:1.6rem } .contact { order:-1 } .actions .button { width:100%; justify-content:center; min-height:58px; font-size:1.1rem; padding:0 16px }
+    .actions .contact { background:var(--accent); color:#141e37; border-color:var(--accent) } .actions .download { background:transparent; color:var(--text); border:1px solid var(--line) } .brand .word { font-size:2.2rem } .brand svg { width:52px; height:52px } }
 .lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}</style>
 </head>
 <body>
 <nav class="lang" aria-label="اللهجة"><a href="./" hreflang="ar-LY" aria-current="page">ليبي</a><a href="eg/" hreflang="ar-EG">مصري</a><a href="sa/" hreflang="ar-SA">سعودي</a></nav>
 <main>
   <header class="brand" dir="ltr"><svg viewBox="4 4 56 56" width="72" height="72" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22" stroke-width="7" stroke-dasharray="106 200"/><circle cx="48.35" cy="17.28" r="5" fill="#b6e5cb" stroke="none"/><path d="M24 32.5L30 38.5L40.5 26" stroke-width="5"/></svg><div><div class="word">Check<span>point</span></div><div class="tag" lang="ar" dir="rtl">كاشير الكافيه والبلايستيشن</div></div></header>
+  <h1>كل دقيقة لعب وكل طلب على الفاتورة، والخزنة مضبوطة باسم الكاشير.</h1>
+  <a class="preview hero" style="display:block" href="presentation/"><img src="presentation/img-ly/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Checkpoint" width="1366" height="768" style="height:auto"></a>
   <p class="lead">برنامج كاشير للكافيه والبلايستيشن والمطعم. الزبون يطلب من تلفونه والكاشير يسمع اسم الطاولة والطلب ويوافق عليه.</p>
-  <div class="row">
-    <a class="button" href="https://github.com/checkpoint-pos/checkpoint-pos.github.io/releases/download/v1.8.0/Checkpoint-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام بلاش</a>
+  <div class="row actions">
+    <a class="button download" href="https://github.com/checkpoint-pos/checkpoint-pos.github.io/releases/download/v1.9.1/Checkpoint-Setup.exe">⬇️ نزّله وجرّبه 7 أيام بلاش</a>
+    <a class="button ghost contact" href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9">💬 ابعثلنا على واتساب ونجهّزوه معاك</a>
+    <a class="button ghost" href="https://pscafe-demo.azurewebsites.net/?lang=ar-LY">🌐 جرّبه أونلاين توا</a>
     <a class="button ghost" href="presentation/">🖥️ عرض البرنامج</a>
-    <a class="button ghost" href="https://pscafe-demo.azurewebsites.net/?lang=ar-LY">🌐 جرّبه أونلاين</a>
-    <a class="button ghost" href="https://wa.me/201011116053">💬 كلّمنا على واتساب</a>
+    <p class="muted small hint">البرنامج للكمبيوتر: افتح الرابط هذا من كمبيوتر المحل باش تنزّله.</p>
   </div>
-  <p class="muted small">الإصدار <bdi dir="ltr">1.8.0</bdi> · ويندوز 10 ولا 11 (64 بت) · حجم الملف تقريبًا 130 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
+  <p class="muted small">الإصدار <bdi dir="ltr">1.9.1</bdi> · ويندوز 10 ولا 11 (64 بت) · حجم الملف تقريبًا 125 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
 
   <h2>3 خطوات بس</h2>
   <div class="steps">
@@ -57,26 +77,28 @@
 
   <h2>أمان الملف</h2>
   <div class="card">
+    <p>ويندوز ممكن يطلّع تحذير لأن البرنامج جديد ومش موقّع بشهادة. نزّله من الصفحة هذي بس.</p>
+    <details><summary>تفاصيل للفنيين</summary>
     <ul>
       <li>المثبّت يتأكد إن ملفاته سليمة وما تبدّلتش وهو يثبّت. قاعدة البيانات من Microsoft، وتأكدنا من توقيعها قبل ما نحطوها في الملف.</li>
       <li>المثبّت غير موقّع بشهادة ناشر. تحقّق من مصدر الملف وبصمته قبل التثبيت.</li>
       <li>باش تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
     </ul>
-    <code>SHA-256: DCBB9A5EB8B295170339C445443FD5DCA08AE5B017041D2E2D9116A573733FEB</code>
+    <code>SHA-256: A0237177B0137EFDFBE0AA6F90573A8183D99CE5EF1EA45B545F57C1C34BD909</code>
     <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\Checkpoint-Setup.exe</span></p>
+    </details>
   </div>
 
   <h2>عرض البرنامج</h2>
-  <a class="preview" href="presentation/"><img src="presentation/img-ly/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Checkpoint" loading="lazy"></a>
   <div class="row" style="margin-top:16px">
-    <a class="button" href="presentation/">🖥️ افتح العرض الكامل (28 شريحة)</a>
-    <a class="button ghost" href="presentation/PS-Cafe-presentation-ar.pdf">📄 نزّله PDF</a>
+    <a class="button" href="presentation/">🖥️ افتح العرض الكامل (27 شريحة)</a>
+    <a class="button ghost" href="presentation/Checkpoint-presentation-ar.pdf">📄 نزّله PDF</a>
   </div>
 
   <h2>بعد التجربة</h2>
-  <div class="card muted">بعد الـ 7 أيام، البرنامج يسكّر فتح طاولات وطلبات جديدة لين تشترك. الحسابات المفتوحة تتسكّر عادي، والتقارير وبياناتك كلها محفوظة على جهازك. كلّمنا باش تشترك وتاخذ كود التفعيل.<div class="row" style="margin-top:16px"><a class="button" href="https://wa.me/201011116053">💬 كلّمنا على واتساب</a></div></div>
+  <div class="card muted">بعد الـ 7 أيام، البرنامج يسكّر فتح طاولات وطلبات جديدة لين تشترك. الحسابات المفتوحة تتسكّر عادي، والتقارير وبياناتك كلها محفوظة على جهازك. كلّمنا باش تشترك وتاخذ كود التفعيل.<p>في الاشتراك، وصّل الجهاز بالنت مرة كل 3 أيام على الأقل باش الاشتراك يتجدّد. بين المرات البرنامج يخدم من غير نت.</p><div class="row" style="margin-top:16px"><a class="button" href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9">💬 كلّمنا على واتساب</a></div></div>
 
-  <footer>© Checkpoint · واتساب <a href="https://wa.me/201011116053"><bdi dir="ltr">01011116053</bdi></a></footer>
+  <footer>© Checkpoint · واتساب <a href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9"><bdi dir="ltr">01011116053</bdi></a></footer>
 </main>
 </body>
 </html>
