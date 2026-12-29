@@ -53,6 +53,9 @@
   .price { margin-top:24px; border-color:var(--accent); font-size:1.2rem }
   details summary { cursor:pointer; min-height:48px; display:flex; align-items:center; font-weight:700 } details summary::before { content:"＋"; margin-inline-end:10px } details[open] summary::before { content:"－" }
   .hero { margin:24px 0 } .hero img { height:360px !important; object-fit:cover; object-position:top }
+  /* A phone cannot open the Windows file, so there the link is sent to the computer instead. */
+  .send { display:none } .actions .send { order:1 }
+  @media (max-width:700px) and (pointer:coarse) { .actions .send { display:inline-flex; background:transparent; color:var(--text); border:1px solid var(--line) } .actions .download { display:none } }
   @media (max-width:700px) { .hero img { height:auto !important } .actions .download { order:1 } .actions .hint { order:2 } main { padding-top:20px } h1 { font-size:1.6rem } .contact { order:-1 } .actions .button { width:100%; justify-content:center; min-height:58px; font-size:1.1rem; padding:0 16px }
     .actions .contact { background:var(--accent); color:#141e37; border-color:var(--accent) } .actions .download { background:transparent; color:var(--text); border:1px solid var(--line) } .brand .word { font-size:2.2rem } .brand svg { width:52px; height:52px } }
 .lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}  .steps.plain .card::before { display: none; }
@@ -66,6 +69,7 @@
   <a class="preview hero" style="display:block" href="presentation/"><img src="presentation/img-ly/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Checkpoint" width="1366" height="768" style="height:auto"></a>
   <p class="lead">برنامج كاشير للكافيه والبلايستيشن والمطعم. الزبون يطلب من تلفونه والكاشير يسمع اسم الطاولة والطلب ويوافق عليه.</p>
   <div class="row actions">
+    <a class="button send" href="https://wa.me/?text=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20Checkpoint%20%D9%84%D9%84%D9%83%D8%A7%D8%B4%D9%8A%D8%B1.%20%D8%A7%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%20%D9%87%D8%B0%D8%A7%20%D9%85%D9%86%20%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%20%D9%88%D9%86%D8%B2%D9%91%D9%84%D9%87%3A%20https%3A//checkpoint-pos.github.io/" data-text="برنامج Checkpoint للكاشير. افتح الرابط هذا من كمبيوتر المحل ونزّله:" data-url="https://checkpoint-pos.github.io/">📤 ابعت الرابط لكمبيوتر المحل</a>
     <a class="button download" href="https://github.com/checkpoint-pos/checkpoint-pos.github.io/releases/download/v1.12.0/Checkpoint-Setup.exe">⬇️ نزّله وجرّبه 7 أيام بلاش</a>
     <a class="button ghost contact" href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9">💬 ابعثلنا على واتساب ونجهّزوه معاك</a>
     <a class="button ghost" href="https://pscafe-demo.azurewebsites.net/?lang=ar-LY">🌐 جرّبه أونلاين توا</a>
@@ -114,5 +118,13 @@
 
   <footer>© Checkpoint · واتساب <a href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9"><bdi dir="ltr">01011116053</bdi></a></footer>
 </main>
+<script>
+  // The phone's own share sheet when it has one; otherwise the link itself opens WhatsApp.
+  const send = document.querySelector('.send')
+  if (navigator.share) send.addEventListener('click', (event) => {
+    event.preventDefault()
+    navigator.share({ text: send.dataset.text, url: send.dataset.url }).catch((problem) => { if (problem.name !== 'AbortError') location.href = send.href })
+  })
+</script>
 </body>
 </html>
