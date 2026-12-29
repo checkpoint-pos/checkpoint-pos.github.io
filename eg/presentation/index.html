@@ -88,7 +88,10 @@ ul.bl li b{font-weight:800}
   .webbar .main { background:#edb9b1; color:#141e37 } .webbar .ghost { color:#fff; border:1px solid #2e3b59 }
 }
 @media screen and (max-width:700px) { .webbar a { min-height:44px; padding:0 14px; font-size:15px } .webbar .home { display:none } }
-@media print { .webbar { display:none } }
+/* As wide as a slide, and never taller than the window. */
+@media screen { .intro { width:297mm; max-width:calc((100vh - var(--bar,76px) - 48px) * 16 / 9 / var(--fit,1)); flex:none }
+  .intro video { display:block; width:100%; height:auto; aspect-ratio:16/9; border-radius:6mm; background:#0b1326; box-shadow:0 8px 32px rgba(0,0,0,.45) } }
+@media print { .webbar, .intro { display:none } }
 </style>
 <script>
   // Fit the 297 mm slides into narrow screens (phones) without sideways scrolling.
@@ -122,6 +125,11 @@ ul.bl li b{font-weight:800}
   <a class="ghost" href="Checkpoint-presentation-ar.pdf">📄 نسخة PDF</a>
 </nav>
 
+<section class="intro" aria-label="فيديو تعريف بالبرنامج">
+ <video controls playsinline preload="none" width="1920" height="1080" poster="tour-cover.jpg" src="checkpoint-tour.mp4">
+  <a href="checkpoint-tour.mp4">اتفرج على الفيديو</a>
+ </video>
+</section>
 <section class="slide dark cover">
  <div class="cl">
   <div class="logo"><div class="mark"><svg viewBox="4 4 56 56" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22" stroke-width="7" stroke-dasharray="106 200"/><circle cx="48.35" cy="17.28" r="5" fill="#1d3570" stroke="none"/><path d="M24 32.5L30 38.5L40.5 26" stroke-width="5"/></svg></div><span class="brand checkpoint">Checkpoint<small dir="rtl" style="letter-spacing:0">كاشير الكافيه والبلايستيشن</small></span></div>
