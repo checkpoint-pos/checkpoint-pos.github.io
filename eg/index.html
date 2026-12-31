@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>برنامج إدارة محل بلايستيشن وكافيه، حساب الوقت والطلبات | Checkpoint</title>
+<title>برنامج كاشير بلايستيشن وكافيه: إدارة المحل وحساب الوقت | Checkpoint</title>
 <link rel="canonical" href="https://checkpoint-pos.github.io/eg/">
 <link rel="alternate" hreflang="ar-EG" href="https://checkpoint-pos.github.io/eg/">
 <link rel="alternate" hreflang="ar-LY" href="https://checkpoint-pos.github.io/">
@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="x-default" href="https://checkpoint-pos.github.io/">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b1326">
-<meta name="description" content="برنامج كاشير لمحلات البلايستيشن والكافيهات في مصر: يحسب وقت كل جهاز بالدقيقة، والطلبات على نفس الفاتورة، وقفلة الوردية باسم الكاشير. جرّبه 7 أيام ببلاش.">
+<meta name="description" content="برنامج إدارة محل بلايستيشن وكافيه في مصر: حساب الوقت بالدقيقة، والطلبات على نفس الفاتورة، وقفلة الوردية باسم الكاشير. نزّله وجرّبه 7 أيام ببلاش.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Checkpoint">
 <meta property="og:locale" content="ar_EG">
@@ -60,6 +60,20 @@
     .actions .contact { background:var(--accent); color:#141e37; border-color:var(--accent) } .actions .download { background:transparent; color:var(--text); border:1px solid var(--line) } .brand .word { font-size:2.2rem } .brand svg { width:52px; height:52px } }
 .lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}  .steps.plain .card::before { display: none; }
   .questions h3 { font-size:1.15rem; margin:26px 0 4px } .questions h3:first-child { margin-top:0 } .questions p { margin:0; color:var(--muted) }
+  .phone-only { display:none }
+  a.preview.hero.pc-only { display:block }
+  @media (max-width:700px) and (pointer:coarse) {
+    .phone-only { display:block }
+    .preview.hero.phone-only img { height:auto }
+    a.preview.hero.pc-only, .actions .show, .actions .hint { display:none }
+    .actions .try { order:-2; background:var(--accent); color:#141e37; border-color:var(--accent) }
+    .actions .contact { order:-1; background:transparent; color:var(--text); border-color:var(--accent) }
+    .actions .watch { order:3; width:100%; text-align:center; padding:12px; color:var(--accent) }
+    main > .lead { display:none }
+  }
+  .pc-words { display:inline }
+  .phone-words { display:none }
+  @media (max-width:700px) and (pointer:coarse) { .pc-words { display:none } .phone-words { display:inline } }
 </style>
 </head>
 <body>
@@ -67,25 +81,28 @@
 <main>
   <header class="brand" dir="ltr"><svg viewBox="4 4 56 56" width="72" height="72" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22" stroke-width="7" stroke-dasharray="106 200"/><circle cx="48.35" cy="17.28" r="5" fill="#b6e5cb" stroke="none"/><path d="M24 32.5L30 38.5L40.5 26" stroke-width="5"/></svg><div><div class="word">Check<span>point</span></div><div class="tag" lang="ar" dir="rtl">كاشير الكافيه والبلايستيشن</div></div></header>
   <h1>كل دقيقة لعب وكل طلب على الفاتورة، والدرج مظبوط باسم الكاشير.</h1>
-  <a class="preview hero" style="display:block" href="presentation/"><img src="../presentation/img/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Checkpoint" width="1366" height="768" style="height:auto"></a>
+  <a class="preview hero pc-only" href="presentation/"><img src="../presentation/img/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Checkpoint" width="1366" height="768" style="height:auto"></a>
+  <a class="preview hero phone-only" href="https://pscafe-demo.azurewebsites.net/?lang=ar-EG"><img src="../presentation/img/demo-phone.jpg" alt="جهازين على شاشة الكاشير، واحد شغال بقاله ساعة و27 دقيقة" width="900" height="697"></a>
   <p class="lead">برنامج كاشير للكافيه والبلايستيشن والمطعم. الزبون يطلب من موبايله، والكاشير يسمع رقم الترابيزة والطلب ويوافق عليه.</p>
   <div class="row actions">
     <a class="button send" href="https://wa.me/?text=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20Checkpoint%20%D9%84%D9%84%D9%83%D8%A7%D8%B4%D9%8A%D8%B1.%20%D8%A7%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D9%84%D9%8A%D9%86%D9%83%20%D8%AF%D9%87%20%D9%85%D9%86%20%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%20%D9%88%D9%86%D8%B2%D9%91%D9%84%D9%87%3A%20https%3A//checkpoint-pos.github.io/eg/" data-text="برنامج Checkpoint للكاشير. افتح اللينك ده من كمبيوتر المحل ونزّله:" data-url="https://checkpoint-pos.github.io/eg/">📤 ابعت اللينك لكمبيوتر المحل</a>
     <a class="button download" href="https://github.com/checkpoint-pos/checkpoint-pos.github.io/releases/download/v1.14.0/Checkpoint-Setup.exe">⬇️ نزّله وجرّبه 7 أيام ببلاش</a>
-    <a class="button ghost contact" href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9">💬 ابعتلنا على واتساب ونجهّزه معاك</a>
-    <a class="button ghost" href="https://pscafe-demo.azurewebsites.net/?lang=ar-EG">🌐 جرّبه أونلاين دلوقتي</a>
-    <a class="button ghost" href="presentation/">🖥️ عرض البرنامج</a>
+    <a class="button ghost contact" href="https://wa.me/201011116053?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D9%84%D9%85%D8%AD%D9%84%D9%8A%20%28%D8%B5%D9%81%D8%AD%D8%A9%29">💬 عايزه على محلي: كلّمنا واتساب</a>
+    <a class="button ghost try" href="https://pscafe-demo.azurewebsites.net/?lang=ar-EG"><span class="pc-words">🌐 جرّبه أونلاين دلوقتي</span><span class="phone-words">📱 جرّب الكاشير من موبايلك دلوقتي</span></a>
+    <a class="button ghost show" href="presentation/">🖥️ عرض البرنامج</a>
+    <a class="phone-only watch" href="presentation/">اتفرج على البرنامج في دقيقتين</a>
     <p class="muted small hint">البرنامج للكمبيوتر: افتح اللينك ده من كمبيوتر المحل عشان تنزّله.</p>
   </div>
   <div class="card price"><strong>أول 20 محل: 1,490 جنيه للسنة الأولى كلها، والتجهيز أونلاين علينا.</strong><br><span class="muted">بعدها 2,490 جنيه في السنة.</span></div>
   <p class="muted small">الإصدار <bdi dir="ltr">1.14.0</bdi> · ويندوز 10 أو 11 (64 بت) · حجم الملف حوالي 125 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
 
-  <h2>3 خطوات بس</h2>
+  <h2>3 خطوات على كمبيوتر المحل</h2>
   <div class="steps">
-    <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">دوس مرتين على Checkpoint-Setup.exe، ووافق على رسالة ويندوز. التثبيت مش محتاج نت.</span></div>
+    <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">الملف حوالي 125 ميجا، يعني دقيقتين تقريبًا على نت سرعته 10 ميجا. دوس عليه مرتين. لو ظهرت شاشة زرقا، دوس «معلومات إضافية» وبعدها «تشغيل على أي حال». التثبيت نفسه مش محتاج نت.</span></div>
     <div class="card"><strong>اعمل حساب المدير</strong><br><span class="muted">البرنامج يفتح لوحده. اكتب اسمك ورقمك السري.</span></div>
-    <div class="card"><strong>ابدأ التجربة</strong><br><span class="muted">من الإعدادات › الاشتراك اكتب اسم المحل ورقم موبايلك ودوس «ابدأ التجربة». محتاج نت المرة دي بس، وبعدها البرنامج شغال كله 7 أيام من غير نت.</span></div>
+    <div class="card"><strong>اختار نوع محلك وابدأ التجربة</strong><br><span class="muted">من الإعدادات › الاشتراك، اختار «نوع محلك» الأول، عشان بعد ما تبدأ مش هتقدر تغيّره بنفسك. اكتب اسم المحل ورقم موبايلك ودوس «ابدأ التجربة». محتاج نت المرة دي بس، وبعدها 7 أيام من غير نت.</span></div>
   </div>
+  <p><a href="https://wa.me/201011116053?text=%D9%88%D9%82%D9%81%D8%AA%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA" style="color:var(--accent)">وقفت في خطوة؟ ابعتلنا صورة الشاشة على واتساب</a></p>
 
   <h2>اطمّن على محلك</h2>
   <div class="steps plain">
@@ -147,6 +164,8 @@
     <h3>محتاج كمبيوتر إيه؟</h3>
     <p>كمبيوتر أو لابتوب عليه ويندوز 10 أو 11، 64 بت.</p>
   </div>
+
+  <p><a href="calculator/" style="color:var(--accent)">حاسبة وقت البلايستيشن: احسب اللعب والطلبات من موبايلك</a></p>
 
   <footer>© Checkpoint · واتساب <a href="https://wa.me/201011116053?text=%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9"><bdi dir="ltr">01011116053</bdi></a></footer>
 </main>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة وقت البلايستيشن: احسب اللعب والطلبات أونلاين | Checkpoint</title>
+<meta name="description" content="اكتب الزبون قعد إمتى وقام إمتى وسعر الساعة، والحساب يطلع بالدقيقة ومعاه الطلبات. مجانًا ومن غير تسجيل، لمحلات البلايستيشن في مصر.">
+<link rel="canonical" href="https://checkpoint-pos.github.io/eg/calculator/">
+<style>
+:root{color-scheme:dark;--bg:#0b1326;--panel:#151f38;--text:#eef1f8;--muted:#aebbdb;--line:#33457a;--field:#7186c4;--accent:#edb9b1;--ink:#141e37}
+*{box-sizing:border-box;min-width:0}body{margin:0;font:18px/1.7 "Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;color:var(--text);background:var(--bg)}
+main{max-width:680px;margin:auto;padding:24px 18px 70px}h1{font-size:1.65rem;line-height:1.35;margin:18px 0 6px}h2{font-size:1.3rem;margin:44px 0 10px}p{margin:0 0 12px}.m{color:var(--muted)}a{color:var(--accent)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin-top:22px}label{display:block;font-weight:600}
+input{display:block;width:100%;height:54px;margin-top:4px;padding:0 14px;font:inherit;font-weight:600;color:var(--text);background:var(--panel);border:1px solid var(--field);border-radius:14px}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button,.b{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border-radius:99px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid var(--field);background:none;color:var(--text)}
+.b.main{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.out{grid-column:1/-1;background:var(--accent);color:var(--ink);border-radius:20px;padding:18px 20px}.out strong{display:block;font-size:2.5rem;line-height:1.25;font-variant-numeric:tabular-nums}.out p{margin:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:start;padding:10px 6px;border-bottom:1px solid var(--line)}
+.row{display:grid;gap:12px;margin-top:18px}@media(min-width:560px){.row{grid-template-columns:1fr 1fr}}
+</style></head><body><main>
+<a href="../">Checkpoint، كاشير البلايستيشن والكافيه</a>
+<h1>حاسبة وقت البلايستيشن</h1>
+<p class="m">اكتب قعد إمتى وقام إمتى، والحساب يطلع بالدقيقة. مجانًا ومن غير تسجيل.</p>
+<form onsubmit="return false">
+<label>قعد الساعة<input type="time" id="a" value="16:10"></label>
+<label>قام الساعة<input type="time" id="z" value="18:00"></label>
+<label>سعر الساعة بالجنيه<input id="p" inputmode="decimal" autocomplete="off" value="30"></label>
+<label>الطلبات بالجنيه<input id="o" inputmode="decimal" autocomplete="off" value="0"></label>
+<button type="button" id="now">قام دلوقتي</button><button type="button" id="new">زبون جديد</button>
+<div class="out" aria-live="polite"><p id="t"></p><strong id="r"></strong><p id="d"></p></div>
+</form>
+<div class="row"><a class="b" id="w" href="#" target="_blank" rel="noopener">ابعت الحساب على واتساب</a></div>
+<h2>جدول سريع بسعر الساعة بتاعك</h2>
+<table><thead><tr><th>لعب قد إيه</th><th>الحساب</th></tr></thead><tbody id="q"></tbody></table>
+<h2>إزاي بتتحسب؟</h2>
+<p>عدد الدقايق × سعر الساعة ÷ 60، والإجمالي بيتقرّب لأقرب جنيه. مثال: ساعة و50 دقيقة، والساعة بـ30، يبقى 110 × 30 ÷ 60 = 55 جنيه.</p>
+<p>لو اللعب عدّى 12 بالليل، الحاسبة بتفهمها لوحدها: من 11:30 بالليل لـ1:15 يبقى ساعة و45 دقيقة.</p>
+<h2>عندك أكتر من جهاز؟</h2>
+<p>الحاسبة بتحسب زبون واحد. Checkpoint بيعدّ كل الأجهزة مع بعض على كمبيوتر المحل، والطلبات بتنزل على نفس الفاتورة، وكل وردية بتتقفل باسم الكاشير. تجربته 7 أيام ببلاش.</p>
+<div class="row"><a class="b main" href="https://pscafe-demo.azurewebsites.net/?lang=ar-EG">جرّب الكاشير من موبايلك</a><a class="b" href="https://wa.me/201011116053?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D9%84%D9%85%D8%AD%D9%84%D9%8A%20%28%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9%29">كلّمنا على واتساب</a></div>
+</main>
+<script>
+const $=i=>document.getElementById(i),
+num=v=>{const n=parseFloat(String(v).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٫,]/g,'.'));return n>0?Math.min(n,1e6):0},
+fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:2}),mins=v=>{const[h,m]=v.split(':');return h*60+ +m},
+hours=h=>h===1?'ساعة':h===2?'ساعتين':h<11?h+' ساعات':h+' ساعة',mt=m=>m===1?'دقيقة':m===2?'دقيقتين':m<11?m+' دقايق':m+' دقيقة',
+say=n=>{const h=Math.floor(n/60),m=n%60;return[h?hours(h):'',m||!h?mt(m):''].filter(Boolean).join(' و')},
+clock=v=>{const[h,m]=v.split(':');return(h%12||12)+':'+m+(h<12?' ص':' م')};
+function run(){const p=num($('p').value),o=num($('o').value);
+ $('q').innerHTML=[15,30,45,60,90,120,180].map(n=>`<tr><td>${n===30?'نص ساعة':n===15?'ربع ساعة':n===90?'ساعة ونص':say(n)}</td><td>${fmt(n*p/60)} جنيه</td></tr>`).join('');
+ if(!$('a').value||!$('z').value){$('t').textContent='اكتب وقت البداية والنهاية';$('r').textContent='';$('d').textContent='';$('w').hidden=true;$('w').style.display='none';return}
+ const n=(mins($('z').value)-mins($('a').value)+1440)%1440,play=Math.round(n*p/60*100)/100,all=Math.round(play+o);
+ $('t').textContent='لعب '+say(n);$('r').textContent=fmt(all)+' جنيه';$('d').textContent=o?`اللعب ${fmt(play)} + الطلبات ${fmt(o)}`:'من غير طلبات';
+ $('w').style.display='';$('w').href='https://wa.me/?text='+encodeURIComponent(`حسابك: ${fmt(all)} جنيه\nمن ${clock($('a').value)} لـ ${clock($('z').value)} (${say(n)})\nاللعب ${fmt(play)} جنيه`+(o?`\nالطلبات ${fmt(o)} جنيه`:''))}
+const at=()=>new Date().toTimeString().slice(0,5);
+['a','z','p','o'].forEach(i=>$(i).addEventListener('input',run));
+$('now').onclick=()=>{$('z').value=at();run()};$('new').onclick=()=>{$('a').value=at();$('z').value='';$('o').value='0';run()};run();
+</script></body></html>
